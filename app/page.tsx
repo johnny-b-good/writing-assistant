@@ -1,3 +1,8 @@
 export default function Home() {
-  return <div className="text-xl text-blue-500">Hello world!</div>;
+  return (
+    <div>
+      <div className="text-xl text-blue-500">Hello world!</div>
+      <button className="btn btn-sm">Go!</button>
+    </div>
+  );
 }
